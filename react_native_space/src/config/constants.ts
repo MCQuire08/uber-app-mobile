@@ -17,7 +17,8 @@ export const CONFIG = {
   RECONNECT_DELAY: 5000,
   MAX_RECONNECT_ATTEMPTS: 10,
   MARKER_ANIMATION_DURATION: 2000,
-  MAPBOX_ACCESS_TOKEN: 'pk.eyJ1IjoicnF1aXJvcyIsImEiOiJjbXBtNnlrcG4wMzd4MnFweDk2M2NobHIxIn0.YRKZqZ5b_I2HlLgkn8Z8lQ',
+  // Set via EXPO_PUBLIC_MAPBOX_TOKEN env variable or replace with your token
+  MAPBOX_ACCESS_TOKEN: process.env.EXPO_PUBLIC_MAPBOX_TOKEN ?? '',
 } as const;
 
 export const STOMP_DESTINATIONS = {

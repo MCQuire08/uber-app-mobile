@@ -58,8 +58,7 @@
       [
         "@rnmapbox/maps",
         {
-          "RNMapboxMapsVersion": "11.12.0",
-          "RNMapboxMapsDownloadToken": "pk.eyJ1IjoicnF1aXJvcyIsImEiOiJjbXBtNnlrcG4wMzd4MnFweDk2M2NobHIxIn0.YRKZqZ5b_I2HlLgkn8Z8lQ"
+          "RNMapboxMapsVersion": "11.12.0"
         }
       ]
     ],
